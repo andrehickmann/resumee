@@ -596,7 +596,8 @@ export const contentEn = {
       stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
       shots: [
         { src: '/projects/cookmark-rezepte.webp', label: 'Recipes' },
-        { src: '/projects/cookmark-kochmodus.webp', label: 'Cooking mode' }
+        { src: '/projects/cookmark-kochmodus.webp', label: 'Cooking mode' },
+        { src: '/projects/cookmark-mobil.webp', label: 'On the phone' }
       ],
       links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
     },
@@ -636,7 +637,7 @@ export const contentEn = {
       description:
         'The Sony in the living room stopped getting updates in 2020. Instead of replacing it: a home screen of my own in the browser, wrapped in a thin WebView shell that lists and launches the installed apps. Plus music videos, photo upload from a phone via QR code, and a hand-built 3D racing game for the kids.',
       stack: ['Nuxt 4', 'Android WebView', 'Three.js', 'Traefik'],
-      shots: [],
+      shots: [{ src: '/projects/tv-home-start.webp', label: 'Home screen' }],
       links: { code: '', live: 'https://tv.hickmann-kuschnereit.de' }
     },
     {

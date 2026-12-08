@@ -678,7 +678,8 @@ export const contentDe = {
       stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
       shots: [
         { src: '/projects/cookmark-rezepte.webp', label: 'Rezepte' },
-        { src: '/projects/cookmark-kochmodus.webp', label: 'Kochmodus' }
+        { src: '/projects/cookmark-kochmodus.webp', label: 'Kochmodus' },
+        { src: '/projects/cookmark-mobil.webp', label: 'Am Handy' }
       ],
       links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
     },
@@ -718,7 +719,7 @@ export const contentDe = {
       description:
         'Der Sony im Wohnzimmer bekommt seit 2020 keine Updates mehr. Statt ihn zu ersetzen: eine eigene Startseite im Browser, eine dünne WebView-Hülle drumherum, die installierte Apps auflistet und startet. Dazu Musikvideos, Foto-Upload per QR-Code vom Handy und ein selbstgebautes 3D-Rennspiel für die Kinder.',
       stack: ['Nuxt 4', 'Android WebView', 'Three.js', 'Traefik'],
-      shots: [],
+      shots: [{ src: '/projects/tv-home-start.webp', label: 'Startseite' }],
       links: { code: '', live: 'https://tv.hickmann-kuschnereit.de' }
     },
     {
