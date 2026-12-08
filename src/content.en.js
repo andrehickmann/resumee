@@ -586,6 +586,34 @@ export const contentEn = {
       links: { code: '', live: 'https://fintara.hickmann-kuschnereit.de' }
     },
     {
+      name: 'Cookmark',
+      kind: 'Recipes · Own product',
+      year: '2026 – present',
+      status: 'live',
+      tagline: 'Cookmark – collect recipes, cook them, share them.',
+      description:
+        'Throw in a reel or a video, the app does the rest: the audio is transcribed locally, AI turns it into a clean recipe with ingredients and steps. Plus a cooking mode that walks you through step by step and flags what can be prepped ahead, friends with likes and comments, achievements to unlock, and a shopping list that knows this week’s flyer prices.',
+      stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
+      shots: [
+        { src: '/projects/cookmark-rezepte.webp', label: 'Recipes' },
+        { src: '/projects/cookmark-kochmodus.webp', label: 'Cooking mode' },
+        { src: '/projects/cookmark-mobil.webp', label: 'On the phone' }
+      ],
+      links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
+    },
+    {
+      name: 'Doppelfeature',
+      kind: 'Film & TV · for two',
+      year: '2026 – present',
+      status: 'live',
+      tagline: 'Doppelfeature – a watchlist for two people who never agree.',
+      description:
+        'Add a film, both vote – whatever both want ends up under “Agreed”. Plus a discovery panel with trending titles, new in the catalogue and what is about to leave it, a discussion thread per film, and a button that starts the title on the Fire TV stick.',
+      stack: ['Nuxt 4', 'TMDB', 'Streaming Availability API', 'Postgres', 'Fire TV'],
+      shots: [{ src: '/projects/doppelfeature-start.webp', label: 'Watch together' }],
+      links: { code: '', live: 'https://doppelfeature.hickmann-kuschnereit.de' }
+    },
+    {
       name: 'Hideout',
       kind: 'Game · Three.js · for my kids',
       year: '2026',
@@ -599,6 +627,54 @@ export const contentEn = {
         { src: '/projects/hideout-lobby.png', label: 'Lobby & globe' }
       ],
       links: { code: '', live: '' }
+    },
+    {
+      name: 'TV-Home',
+      kind: 'Android TV · Living room',
+      year: '2026 – present',
+      status: 'live',
+      tagline: 'TV-Home – a home screen for a TV its maker forgot.',
+      description:
+        'The Sony in the living room stopped getting updates in 2020. Instead of replacing it: a home screen of my own in the browser, wrapped in a thin WebView shell that lists and launches the installed apps. Plus music videos, photo upload from a phone via QR code, and a hand-built 3D racing game for the kids.',
+      stack: ['Nuxt 4', 'Android WebView', 'Three.js', 'Traefik'],
+      shots: [{ src: '/projects/tv-home-start.webp', label: 'Home screen' }],
+      links: { code: '', live: 'https://tv.hickmann-kuschnereit.de' }
+    },
+    {
+      name: 'MacAmp',
+      kind: 'macOS · Nostalgia',
+      year: '2026 – present',
+      status: 'v0.3.0 · open source',
+      tagline: 'MacAmp – Winamp 2.x, native on macOS, with the original skins.',
+      description:
+        'A native player that looks like 1999: main window, equalizer and playlist, each shadeable on its own just like back then. Loads classic .wsz skins, plays internet radio, keeps a media library and hooks up to Spotify if you want. Written in Swift and AppKit, no Electron.',
+      stack: ['Swift', 'AppKit', 'Swift Package', 'Spotify Web API'],
+      shots: [
+        { src: '/projects/macamp-player.webp', label: 'Player' },
+        { src: '/projects/macamp-library.webp', label: 'Library' },
+        { src: '/projects/macamp-visualizer.webp', label: 'Visualizer' }
+      ],
+      links: {
+        code: 'https://github.com/andrehickmann/macamp',
+        live: 'https://andrehickmann.github.io/macamp/'
+      }
+    },
+    {
+      name: 'Hogwatch',
+      kind: 'macOS · Tool',
+      year: '2026 – present',
+      status: 'live · open source',
+      tagline: 'Hogwatch – built because my Mac crawled and nothing would say why.',
+      description:
+        'A menu bar app that shows what the machine is actually burning: CPU and watts, RAM by footprint, temperatures as a heatmap, open ports, SSD health and 24 hours of history. Plus an explanation for every system daemon and a notification when an orphaned process has been eating cores for days. Swift, no dependencies, no Xcode project.',
+      stack: ['Swift', 'SwiftUI', 'IOKit', 'No dependencies'],
+      shots: [
+        { src: '/projects/hogwatch-history.webp', label: '24-hour history' },
+        { src: '/projects/hogwatch-cpu.webp', label: 'CPU & watts' },
+        { src: '/projects/hogwatch-temperatur.webp', label: 'Temperatures' },
+        { src: '/projects/hogwatch-ports.webp', label: 'Open ports' }
+      ],
+      links: { code: 'https://github.com/andrehickmann/hogwatch', live: '' }
     },
     {
       name: 'FindMy Monitor',
