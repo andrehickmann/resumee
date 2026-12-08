@@ -676,7 +676,10 @@ export const contentDe = {
       description:
         'Reel oder Video einwerfen, den Rest macht die App: Die Tonspur wird lokal transkribiert, daraus entsteht per KI ein sauberes Rezept mit Zutaten und Schritten. Dazu ein Kochmodus, der Schritt für Schritt führt und sagt, was sich vorbereiten lässt, Freunde mit Likes und Kommentaren, Erfolge zum Freischalten und eine Einkaufsliste, die Prospektpreise kennt.',
       stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
-      shots: [],
+      shots: [
+        { src: '/projects/cookmark-rezepte.webp', label: 'Rezepte' },
+        { src: '/projects/cookmark-kochmodus.webp', label: 'Kochmodus' }
+      ],
       links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
     },
     {
@@ -688,7 +691,7 @@ export const contentDe = {
       description:
         'Film eintragen, beide stimmen ab – was beide wollen, landet unter „Einig“. Dazu ein Entdecken-Panel mit Trending, Neuzugängen und Titeln, die bald aus dem Katalog fliegen, eine Diskussion pro Film und ein Knopf, der den Titel direkt auf dem Fire-TV-Stick startet.',
       stack: ['Nuxt 4', 'TMDB', 'Streaming Availability API', 'Postgres', 'Fire TV'],
-      shots: [],
+      shots: [{ src: '/projects/doppelfeature-start.webp', label: 'Zusammen sehen' }],
       links: { code: '', live: 'https://doppelfeature.hickmann-kuschnereit.de' }
     },
     {
@@ -746,7 +749,12 @@ export const contentDe = {
       description:
         'Eine Menüleisten-App, die zeigt, was die Maschine gerade frisst: CPU und Watt, RAM nach Footprint, Temperaturen als Heatmap, offene Ports, SSD-Gesundheit und 24 Stunden Verlauf. Dazu eine Erklärung zu jedem Systemdienst und eine Mitteilung, wenn ein verwaister Prozess seit Tagen Kerne belegt. Swift ohne Abhängigkeiten, ohne Xcode-Projekt.',
       stack: ['Swift', 'SwiftUI', 'IOKit', 'ohne Abhängigkeiten'],
-      shots: [{ src: '/projects/hogwatch-history.webp', label: '24-Stunden-Verlauf' }],
+      shots: [
+        { src: '/projects/hogwatch-history.webp', label: '24-Stunden-Verlauf' },
+        { src: '/projects/hogwatch-cpu.webp', label: 'CPU & Watt' },
+        { src: '/projects/hogwatch-temperatur.webp', label: 'Temperaturen' },
+        { src: '/projects/hogwatch-ports.webp', label: 'Offene Ports' }
+      ],
       links: { code: 'https://github.com/andrehickmann/hogwatch', live: '' }
     },
     {

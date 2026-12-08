@@ -594,7 +594,10 @@ export const contentEn = {
       description:
         'Throw in a reel or a video, the app does the rest: the audio is transcribed locally, AI turns it into a clean recipe with ingredients and steps. Plus a cooking mode that walks you through step by step and flags what can be prepped ahead, friends with likes and comments, achievements to unlock, and a shopping list that knows this week’s flyer prices.',
       stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
-      shots: [],
+      shots: [
+        { src: '/projects/cookmark-rezepte.webp', label: 'Recipes' },
+        { src: '/projects/cookmark-kochmodus.webp', label: 'Cooking mode' }
+      ],
       links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
     },
     {
@@ -606,7 +609,7 @@ export const contentEn = {
       description:
         'Add a film, both vote – whatever both want ends up under “Agreed”. Plus a discovery panel with trending titles, new in the catalogue and what is about to leave it, a discussion thread per film, and a button that starts the title on the Fire TV stick.',
       stack: ['Nuxt 4', 'TMDB', 'Streaming Availability API', 'Postgres', 'Fire TV'],
-      shots: [],
+      shots: [{ src: '/projects/doppelfeature-start.webp', label: 'Watch together' }],
       links: { code: '', live: 'https://doppelfeature.hickmann-kuschnereit.de' }
     },
     {
@@ -664,7 +667,12 @@ export const contentEn = {
       description:
         'A menu bar app that shows what the machine is actually burning: CPU and watts, RAM by footprint, temperatures as a heatmap, open ports, SSD health and 24 hours of history. Plus an explanation for every system daemon and a notification when an orphaned process has been eating cores for days. Swift, no dependencies, no Xcode project.',
       stack: ['Swift', 'SwiftUI', 'IOKit', 'No dependencies'],
-      shots: [{ src: '/projects/hogwatch-history.webp', label: '24-hour history' }],
+      shots: [
+        { src: '/projects/hogwatch-history.webp', label: '24-hour history' },
+        { src: '/projects/hogwatch-cpu.webp', label: 'CPU & watts' },
+        { src: '/projects/hogwatch-temperatur.webp', label: 'Temperatures' },
+        { src: '/projects/hogwatch-ports.webp', label: 'Open ports' }
+      ],
       links: { code: 'https://github.com/andrehickmann/hogwatch', live: '' }
     },
     {
