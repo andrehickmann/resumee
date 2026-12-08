@@ -668,6 +668,30 @@ export const contentDe = {
       links: { code: '', live: 'https://fintara.hickmann-kuschnereit.de' }
     },
     {
+      name: 'Cookmark',
+      kind: 'Rezepte · Eigenes Produkt',
+      year: '2026 – heute',
+      status: 'live',
+      tagline: 'Cookmark – Rezepte sammeln, kochen, teilen.',
+      description:
+        'Reel oder Video einwerfen, den Rest macht die App: Die Tonspur wird lokal transkribiert, daraus entsteht per KI ein sauberes Rezept mit Zutaten und Schritten. Dazu ein Kochmodus, der Schritt für Schritt führt und sagt, was sich vorbereiten lässt, Freunde mit Likes und Kommentaren, Erfolge zum Freischalten und eine Einkaufsliste, die Prospektpreise kennt.',
+      stack: ['Nuxt 4', 'Postgres', 'whisper.cpp', 'Claude API', 'Passkeys'],
+      shots: [],
+      links: { code: '', live: 'https://cookmark.hickmann-kuschnereit.de' }
+    },
+    {
+      name: 'Doppelfeature',
+      kind: 'Film & Serie · zu zweit',
+      year: '2026 – heute',
+      status: 'live',
+      tagline: 'Doppelfeature – die Watchlist für zwei, die sich nicht einigen können.',
+      description:
+        'Film eintragen, beide stimmen ab – was beide wollen, landet unter „Einig“. Dazu ein Entdecken-Panel mit Trending, Neuzugängen und Titeln, die bald aus dem Katalog fliegen, eine Diskussion pro Film und ein Knopf, der den Titel direkt auf dem Fire-TV-Stick startet.',
+      stack: ['Nuxt 4', 'TMDB', 'Streaming Availability API', 'Postgres', 'Fire TV'],
+      shots: [],
+      links: { code: '', live: 'https://doppelfeature.hickmann-kuschnereit.de' }
+    },
+    {
       name: 'Hideout',
       kind: 'Game · Three.js · für meine Kinder',
       year: '2026',
@@ -681,6 +705,49 @@ export const contentDe = {
         { src: '/projects/hideout-lobby.png', label: 'Lobby & Globus' }
       ],
       links: { code: '', live: '' }
+    },
+    {
+      name: 'TV-Home',
+      kind: 'Android TV · Wohnzimmer',
+      year: '2026 – heute',
+      status: 'live',
+      tagline: 'TV-Home – eigene Startseite für einen Fernseher, den Sony vergessen hat.',
+      description:
+        'Der Sony im Wohnzimmer bekommt seit 2020 keine Updates mehr. Statt ihn zu ersetzen: eine eigene Startseite im Browser, eine dünne WebView-Hülle drumherum, die installierte Apps auflistet und startet. Dazu Musikvideos, Foto-Upload per QR-Code vom Handy und ein selbstgebautes 3D-Rennspiel für die Kinder.',
+      stack: ['Nuxt 4', 'Android WebView', 'Three.js', 'Traefik'],
+      shots: [],
+      links: { code: '', live: 'https://tv.hickmann-kuschnereit.de' }
+    },
+    {
+      name: 'MacAmp',
+      kind: 'macOS · Nostalgie',
+      year: '2026 – heute',
+      status: 'v0.3.0 · Open Source',
+      tagline: 'MacAmp – Winamp 2.x, nativ für macOS, mit echten alten Skins.',
+      description:
+        'Ein nativer Player im Look von 1999: Hauptfenster, Equalizer und Playlist, jedes einzeln einklappbar wie damals. Lädt klassische .wsz-Skins, spielt Internetradio, verwaltet eine Medienbibliothek und hängt auf Wunsch an Spotify. Geschrieben in Swift und AppKit, ohne Electron.',
+      stack: ['Swift', 'AppKit', 'Swift Package', 'Spotify Web API'],
+      shots: [
+        { src: '/projects/macamp-player.webp', label: 'Player' },
+        { src: '/projects/macamp-library.webp', label: 'Mediathek' },
+        { src: '/projects/macamp-visualizer.webp', label: 'Visualizer' }
+      ],
+      links: {
+        code: 'https://github.com/andrehickmann/macamp',
+        live: 'https://andrehickmann.github.io/macamp/'
+      }
+    },
+    {
+      name: 'Hogwatch',
+      kind: 'macOS · Werkzeug',
+      year: '2026 – heute',
+      status: 'live · Open Source',
+      tagline: 'Hogwatch – entstanden, weil mein Mac kroch und keiner sagte warum.',
+      description:
+        'Eine Menüleisten-App, die zeigt, was die Maschine gerade frisst: CPU und Watt, RAM nach Footprint, Temperaturen als Heatmap, offene Ports, SSD-Gesundheit und 24 Stunden Verlauf. Dazu eine Erklärung zu jedem Systemdienst und eine Mitteilung, wenn ein verwaister Prozess seit Tagen Kerne belegt. Swift ohne Abhängigkeiten, ohne Xcode-Projekt.',
+      stack: ['Swift', 'SwiftUI', 'IOKit', 'ohne Abhängigkeiten'],
+      shots: [{ src: '/projects/hogwatch-history.webp', label: '24-Stunden-Verlauf' }],
+      links: { code: 'https://github.com/andrehickmann/hogwatch', live: '' }
     },
     {
       name: 'FindMy Monitor',
