@@ -21,7 +21,7 @@
     "lint:staged": "lint-staged"
   },
   "dependencies": {
-    "@unhead/vue": "^3.5.4",
+    "@unhead/vue": "^3.5.5",
     "vue": "^3.5.47",
     "vue-i18n": "^11.4.24",
     "vue-router": "^5.6.1"
